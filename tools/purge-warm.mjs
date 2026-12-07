@@ -5,14 +5,20 @@
 //   warm:  requests every sitemap page + the assets the home page references, so the first visitor / Googlebot
 //          gets a HIT in this machine's Cloudflare data centre and in the Smart Tiered Cache upper tier.
 // Only purges zones that carry our cache rule (others are left alone, e.g. the 10 old city lock* sites).
-// Needs CLOUDFLARE_EMAIL + CLOUDFLARE_API_KEY for the purge; the warm needs nothing.
-// Usage: node purge-warm.mjs <host...>            (purge + warm)
+// Needs CLOUDFLARE_EMAIL + CLOUDFLARE_API_KEY for the purge (exit 1 without them); the warm needs nothing.
+// Usage: node purge-warm.mjs <host> --dist <dir>   (wait until the live origin serves <dir>, then purge + warm)
+//        node purge-warm.mjs <host...>            (purge + warm now)
 //        node purge-warm.mjs --warm-only <host...> | --list <file>   (one host per line)
 // Exit 1 if any warmed URL is not 200.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { execFileSync } from "node:child_process";
 const API = "https://api.cloudflare.com/client/v4";
+// On this Windows PC the key lives in the USER env vars but is sometimes missing from a shell: read it from there.
+for (const k of ["CLOUDFLARE_EMAIL", "CLOUDFLARE_API_KEY"]) if (!process.env[k] && process.platform === "win32") {
+  try { process.env[k] = execFileSync("powershell", ["-NoProfile", "-Command", `[Environment]::GetEnvironmentVariable('${k}','User')`], { encoding: "utf8" }).trim(); } catch {}
+}
 const H = { "X-Auth-Email": process.env.CLOUDFLARE_EMAIL, "X-Auth-Key": process.env.CLOUDFLARE_API_KEY, "Content-Type": "application/json" };
 const UA = { "User-Agent": "Mozilla/5.0 (compatible; cache-warm/1.0)", "Accept-Encoding": "gzip, deflate, br" };
 const DESC_PREFIX = "Cache HTML + assets at the edge";
@@ -25,7 +31,7 @@ async function zoneFor(host) {
   }
 }
 export async function purge(host) {
-  if (!H["X-Auth-Key"]) return `purge skipped (no CLOUDFLARE_API_KEY)`;
+  if (!H["X-Auth-Key"]) return `PURGE FAILED: CLOUDFLARE_EMAIL / CLOUDFLARE_API_KEY not in env (pages stay stale for up to 30 days)`;
   const z = await zoneFor(host); if (!z) return `PURGE FAILED: no zone for ${host}`;
   const rs = await fetch(`${API}/zones/${z}/rulesets/phases/http_request_cache_settings/entrypoint`, { headers: H }).then((r) => r.json());
   if (!(rs.result?.rules || []).some((r) => (r.description || "").startsWith(DESC_PREFIX))) return `purge skipped (zone has no edge-cache rule)`;
@@ -33,6 +39,25 @@ export async function purge(host) {
   if (!r.success) r = await fetch(`${API}/zones/${z}/purge_cache`, { method: "POST", headers: H, body: '{"purge_everything":true}' }).then((r) => r.json());
   return r.success ? "purged" : `PURGE FAILED ${JSON.stringify(r.errors)}`;
 }
+// Wait until the custom domain's ORIGIN serves this build: fetch home + root sitemap with a cache-busting query
+// (a different cache key, so it always reaches the live Pages deployment) and compare byte-for-byte with dist/.
+// Purging + warming before the new deployment is live re-caches the OLD pages (London-Electricians-173, 7 Dec 2026).
+export async function waitForBuild(host, dist, maxMs = 180000) {
+  const files = ["index.html", ...fs.readdirSync(dist).filter((f) => /^sitemap.*\.xml$/.test(f)).slice(0, 1)];
+  const want = files.map((f) => fs.readFileSync(path.join(dist, f)));
+  const t0 = Date.now();
+  while (Date.now() - t0 < maxMs) {
+    let same = true;
+    for (let i = 0; i < files.length && same; i++) {
+      const u = `https://${host}/${files[i] === "index.html" ? "" : files[i]}?deploy-check=${Date.now()}`;
+      try { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(15000) }); same = r.status === 200 && Buffer.from(await r.arrayBuffer()).equals(want[i]); } catch { same = false; }
+    }
+    if (same) return `new build live after ${Math.round((Date.now() - t0) / 1000)} s`;
+    await new Promise((r) => setTimeout(r, 3000));
+  }
+  return `WAIT TIMED OUT after ${maxMs / 1000} s (live origin still differs from ${dist}); purging anyway`;
+}
+
 async function get(u) {
   for (let t = 0; t < 2; t++) {
     try { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(30000) }); const b = await r.text(); return { u, s: r.status, c: r.headers.get("cf-cache-status") || "", b }; }
@@ -61,6 +86,8 @@ export async function warm(host) {
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   const args = process.argv.slice(2);
   const warmOnly = args.includes("--warm-only");
+  const di = args.indexOf("--dist"); const dist = di >= 0 ? args[di + 1] : null;
+  if (dist) args.splice(di, 2);
   let hosts = args.filter((a) => !a.startsWith("--"));
   const li = args.indexOf("--list"); if (li >= 0) { hosts = hosts.filter((h) => h !== args[li + 1]); hosts.push(...fs.readFileSync(args[li + 1], "utf8").split(/\r?\n/).map((s) => s.trim()).filter((s) => s && !s.startsWith("#"))); }
   const colo = (await (await fetch("https://www.cloudflare.com/cdn-cgi/trace")).text()).match(/colo=(\w+)/)?.[1];
@@ -69,9 +96,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   await Promise.all(Array.from({ length: 4 }, async () => {
     while (k < hosts.length) {
       const h = hosts[k++];
+      if (dist && !warmOnly) console.log(`${h}: ${await waitForBuild(h, dist)}`);
       const p = warmOnly ? "" : await purge(h);
       if (p.includes("no edge-cache rule")) { console.log(`${h}: ${p}, not warmed`); continue; }
       if (p === "purged") await new Promise((r) => setTimeout(r, 2000));
+      if (p.startsWith("PURGE FAILED")) bad++;
       const r = await warm(h); n += r.total; bad += r.bad.length;
       console.log(`${h}: ${p ? p + ", " : ""}${r.total} URLs warmed${r.bad.length ? `, ${r.bad.length} NOT 200: ` + r.bad.slice(0, 5).map((b) => `${b.s} ${b.u}`).join(" ") : ""}`);
     }

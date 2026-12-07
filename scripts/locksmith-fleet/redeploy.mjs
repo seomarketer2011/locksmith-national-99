@@ -84,7 +84,7 @@ for (const site of selected) {
       if (!args.skip_deploy) {
         await ensureProductionBranch(cfProject);
         runDeploy(scratch, cfProject);
-        purgeAndWarm(site.domain);
+        purgeAndWarm(site.domain, join(scratch, "dist"));
       }
       if (args.fix_cname && !args.skip_deploy) await fixCname(site.domain, cfProject);
     }
@@ -319,8 +319,8 @@ function runDeploy(scratch, project) {
 // Brand zones cache HTML at the Cloudflare edge for 30 days (Dec 2026, tools/purge-warm.mjs): purge this
 // site's hostname and re-warm its pages, or visitors keep getting the old build. Zones without the edge-cache
 // rule (e.g. the 10 old city sites) are skipped by the tool. Never fails the deploy.
-function purgeAndWarm(domain) {
-  const r = spawnSync(process.execPath, [join(ROOT, "tools", "purge-warm.mjs"), domain], { stdio: "inherit", env: process.env });
+function purgeAndWarm(domain, dist) {
+  const r = spawnSync(process.execPath, [join(ROOT, "tools", "purge-warm.mjs"), domain, "--dist", dist], { stdio: "inherit", env: process.env });
   if (r.status !== 0) console.warn(`  ⚠ purge/warm reported problems for ${domain}`);
 }
 
