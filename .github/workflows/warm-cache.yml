@@ -1,0 +1,20 @@
+# Keep Cloudflare's edge cache warm in the US data centres Googlebot crawls from (brand hubs + town subdomains).
+# GitHub's runners are in the US. Only visits public pages: no keys needed.
+# Every 6 hours at :25 (London locksmiths :15, London electricians :45); also "Run workflow" by hand after deploys.
+name: Warm edge cache (US)
+on:
+  schedule:
+    - cron: "25 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  warm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node tools/purge-warm.mjs --warm-only --list tools/warm-hosts.txt

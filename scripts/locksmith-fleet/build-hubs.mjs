@@ -485,6 +485,10 @@ async function deployHub(cfg, outDir) {
   }
 
   await ensureWwwRedirect(zone.id, headers);
+
+  // The zone caches HTML at the edge for 30 days (Dec 2026): purge the hub host and re-warm it.
+  const pw = spawnSync(process.execPath, [join(ROOT, "tools", "purge-warm.mjs"), cfg.domain], { stdio: "inherit", env: process.env });
+  if (pw.status !== 0) console.warn(`  ⚠ purge/warm reported problems for ${cfg.domain}`);
 }
 
 // Same rule the rest of the estate uses: any www.* host 301s to the bare

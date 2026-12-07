@@ -84,3 +84,14 @@ CLOUDFLARE_API_KEY=...
 Extracted (fresh snapshot, no history) from the `auto_html_creator` monorepo
 branch `claude/redeploy-locksmith-domain-KhknM`, which was the canonical source
 of the fleet.
+
+## Edge cache (Dec 2026)
+
+The 11 brand zones cache every page of the hubs and town subdomains at the Cloudflare edge for 30 days
+(Cache Rule + Smart Tiered Cache + TLS 1.2; set by `Desktop/Ehsan Khan/20 Edge Speed/zone-speed.mjs`, zone
+snapshots there). So every deploy must purge and re-warm: `redeploy.mjs` and `build-hubs.mjs --deploy` call
+`tools/purge-warm.mjs <host>` after `wrangler pages deploy` (needs CLOUDFLARE_EMAIL + CLOUDFLARE_API_KEY).
+The 10 old city lock* sites have no edge-cache rule and are skipped.
+`.github/workflows/warm-cache.yml` warms every host in `tools/warm-hosts.txt` from GitHub's US runners every
+6 hours (:25). Add new hosts to that list. After a deploy you can start it by hand:
+`gh workflow run warm-cache.yml -R seomarketer2011/locksmith-national-99`.
