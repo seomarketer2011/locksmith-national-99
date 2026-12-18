@@ -456,7 +456,7 @@ async function deployHub(cfg, outDir) {
   }
 
   const r = spawnSync("npx", ["wrangler", "pages", "deploy", outDir, "--project-name", project, "--branch", "main", "--commit-dirty=true"], {
-    stdio: "inherit", env: process.env, cwd: ROOT,
+    stdio: "inherit", env: process.env, cwd: ROOT, shell: process.platform === "win32", // npx is a .cmd shim on Windows
   });
   if (r.status !== 0) die(`wrangler deploy failed for ${cfg.domain}`);
   console.log(`  ✓ deployed ${cfg.domain} → ${project}.pages.dev`);
