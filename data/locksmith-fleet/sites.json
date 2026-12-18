@@ -118,7 +118,8 @@
     "location": "Bournemouth",
     "color": "Black Gold Logo",
     "cf_project": "bournemouth---shield-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "castleford.shield-locksmiths.co.uk",
@@ -129,7 +130,8 @@
     "location": "Castleford",
     "color": "Red Yellow Logo",
     "cf_project": "castleford---shield-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "chester.shield-locksmiths.co.uk",
@@ -140,7 +142,8 @@
     "location": "Chester",
     "color": "Black White Gold Logo",
     "cf_project": "chester---shield-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "consett.shield-locksmiths.co.uk",
@@ -151,7 +154,8 @@
     "location": "Consett",
     "color": "Blue Green White Logo",
     "cf_project": "consett---shield-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "hucknall.shield-locksmiths.co.uk",
@@ -162,7 +166,8 @@
     "location": "Hucknall",
     "color": "Blue Yellow White Logo",
     "cf_project": "hucknall---shield-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "lancing.shield-locksmiths.co.uk",
@@ -173,7 +178,8 @@
     "location": "Lancing",
     "color": "Giant Key Silver Gold Logo",
     "cf_project": "lancing---shield-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "normanton.shield-locksmiths.co.uk",
@@ -184,7 +190,8 @@
     "location": "Normanton",
     "color": "Yellow Black Logo",
     "cf_project": "normanton---shield-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "runcorn.shield-locksmiths.co.uk",
@@ -195,7 +202,8 @@
     "location": "Runcorn",
     "color": "Metal White Orange Logo",
     "cf_project": "runcorn---shield-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "wilmslow.shield-locksmiths.co.uk",
@@ -206,7 +214,8 @@
     "location": "Wilmslow",
     "color": "Red White Blue Logo",
     "cf_project": "wilmslow---shield-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "boston.shieldx-locksmiths.co.uk",
@@ -217,7 +226,8 @@
     "location": "Boston",
     "color": "Red Yellow Logo",
     "cf_project": "boston---shieldx-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "farnborough.shieldx-locksmiths.co.uk",
@@ -228,7 +238,8 @@
     "location": "Farnborough",
     "color": "Metal White Orange Logo",
     "cf_project": "farnborough---shieldx-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "hastings.shieldx-locksmiths.co.uk",
@@ -239,7 +250,8 @@
     "location": "Hastings",
     "color": "Black White Gold Logo",
     "cf_project": "hastings---shieldx-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "huntingdon.shieldx-locksmiths.co.uk",
@@ -250,7 +262,8 @@
     "location": "Huntingdon",
     "color": "Red White Blue Logo",
     "cf_project": "huntingdon---shieldx-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "locksheath.shieldx-locksmiths.co.uk",
@@ -261,7 +274,8 @@
     "location": "Locks Heath",
     "color": "Blue Yellow White Logo",
     "cf_project": "locksheath---shieldx-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "newark-on-trent.shieldx-locksmiths.co.uk",
@@ -272,7 +286,8 @@
     "location": "Newark-on-Trent",
     "color": "Blue Green White Logo",
     "cf_project": "newark-on-trent---shieldx-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "peterborough.shieldx-locksmiths.co.uk",
@@ -283,7 +298,8 @@
     "location": "Peterborough",
     "color": "Black Gold Logo",
     "cf_project": "peterborough---shieldx-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "sompting.shieldx-locksmiths.co.uk",
@@ -294,7 +310,8 @@
     "location": "Sompting",
     "color": "Giant Key Silver Gold Logo",
     "cf_project": "sompting---shieldx-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "westhoughton.shieldx-locksmiths.co.uk",
@@ -305,7 +322,8 @@
     "location": "Westhoughton",
     "color": "Yellow Black Logo",
     "cf_project": "westhoughton---shieldx-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "arnold.steelok-locksmiths.co.uk",
@@ -316,7 +334,8 @@
     "location": "Arnold",
     "color": "Red Yellow Logo",
     "cf_project": "arnold---steelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "bloxwich.steelok-locksmiths.co.uk",
@@ -327,7 +346,8 @@
     "location": "Bloxwich",
     "color": "Metal White Orange Logo",
     "cf_project": "bloxwich---steelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "burntwood.steelok-locksmiths.co.uk",
@@ -338,7 +358,8 @@
     "location": "Burntwood",
     "color": "Blue Green White Logo",
     "cf_project": "burntwood---steelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "burtonupontrent.steelok-locksmiths.co.uk",
@@ -349,7 +370,8 @@
     "location": "Burton upon Trent",
     "color": "Black White Gold Logo",
     "cf_project": "burtonupontrent---steelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "cheltenham.steelok-locksmiths.co.uk",
@@ -360,7 +382,8 @@
     "location": "Cheltenham",
     "color": "Black Gold Logo",
     "cf_project": "cheltenham---steelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "greatmalvern.steelok-locksmiths.co.uk",
@@ -371,7 +394,8 @@
     "location": "Great Malvern",
     "color": "Blue Yellow White Logo",
     "cf_project": "greatmalvern---steelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "horwich.steelok-locksmiths.co.uk",
@@ -382,7 +406,8 @@
     "location": "Horwich",
     "color": "Yellow Black Logo",
     "cf_project": "horwich---steelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "caterham.surelok-locksmiths.co.uk",
@@ -393,7 +418,8 @@
     "location": "Caterham",
     "color": "Yellow Black Logo",
     "cf_project": "caterham---surelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "eastgrinstead.surelok-locksmiths.co.uk",
@@ -404,7 +430,8 @@
     "location": "East Grinstead",
     "color": "Red White Blue Logo",
     "cf_project": "eastgrinstead---surelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "hemelhempstead.surelok-locksmiths.co.uk",
@@ -415,7 +442,8 @@
     "location": "Hemel Hempstead",
     "color": "Black White Gold Logo",
     "cf_project": "hemelhempstead---surelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "kingslynn.surelok-locksmiths.co.uk",
@@ -426,7 +454,8 @@
     "location": "King's Lynn",
     "color": "Red Yellow Logo",
     "cf_project": "kingslynn---surelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "loughborough.surelok-locksmiths.co.uk",
@@ -437,7 +466,8 @@
     "location": "Loughborough",
     "color": "Metal White Orange Logo",
     "cf_project": "loughborough---surelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "radcliffe.surelok-locksmiths.co.uk",
@@ -448,7 +478,8 @@
     "location": "Radcliffe",
     "color": "Blue Green White Logo",
     "cf_project": "radcliffe---surelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "stoke-on-trent.surelok-locksmiths.co.uk",
@@ -459,7 +490,8 @@
     "location": "Stoke-on-Trent",
     "color": "Black Gold Logo",
     "cf_project": "stoke-on-trent---surelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "thundersley.surelok-locksmiths.co.uk",
@@ -470,7 +502,8 @@
     "location": "Thundersley",
     "color": "Giant Key Silver Gold Logo",
     "cf_project": "thundersley---surelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "westbridgford.surelok-locksmiths.co.uk",
@@ -481,7 +514,8 @@
     "location": "West Bridgford",
     "color": "Blue Yellow White Logo",
     "cf_project": "westbridgford---surelok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "abingdon-on-thames.suresec-locksmiths.co.uk",
@@ -492,7 +526,8 @@
     "location": "Abingdon-on-Thames",
     "color": "Blue Yellow White Logo",
     "cf_project": "abingdon-on-thames---suresec-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "aldershot.suresec-locksmiths.co.uk",
@@ -503,7 +538,8 @@
     "location": "Aldershot",
     "color": "Red Yellow Logo",
     "cf_project": "aldershot---suresec-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "chesham.suresec-locksmiths.co.uk",
@@ -514,7 +550,8 @@
     "location": "Chesham",
     "color": "Red White Blue Logo",
     "cf_project": "chesham---suresec-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "daventry.suresec-locksmiths.co.uk",
@@ -525,7 +562,8 @@
     "location": "Daventry",
     "color": "Blue Green White Logo",
     "cf_project": "daventry---suresec-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "gateshead.suresec-locksmiths.co.uk",
@@ -536,7 +574,8 @@
     "location": "Gateshead",
     "color": "Black Gold Logo",
     "cf_project": "gateshead---suresec-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "skegness.suresec-locksmiths.co.uk",
@@ -547,7 +586,8 @@
     "location": "Skegness",
     "color": "Yellow Black Logo",
     "cf_project": "skegness---suresec-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "tamworth.suresec-locksmiths.co.uk",
@@ -558,7 +598,8 @@
     "location": "Tamworth",
     "color": "Black White Gold Logo",
     "cf_project": "tamworth---suresec-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "welwyngardencity.suresec-locksmiths.co.uk",
@@ -569,7 +610,8 @@
     "location": "Welwyn Garden City",
     "color": "Metal White Orange Logo",
     "cf_project": "welwyngardencity---suresec-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "atherton.toplock-locksmiths.co.uk",
@@ -580,7 +622,8 @@
     "location": "Atherton",
     "color": "Red White Blue Logo",
     "cf_project": "atherton---toplock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "blyth.toplock-locksmiths.co.uk",
@@ -591,7 +634,8 @@
     "location": "Blyth",
     "color": "Blue Yellow White Logo",
     "cf_project": "blyth---toplock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "caversham.toplock-locksmiths.co.uk",
@@ -602,7 +646,8 @@
     "location": "Caversham",
     "color": "Blue Green White Logo",
     "cf_project": "caversham---toplock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "farnham.toplock-locksmiths.co.uk",
@@ -613,7 +658,8 @@
     "location": "Farnham",
     "color": "Giant Key Silver Gold Logo",
     "cf_project": "farnham---toplock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "leamingtonspa.toplock-locksmiths.co.uk",
@@ -624,7 +670,8 @@
     "location": "Royal Leamington Spa",
     "color": "Red Yellow Logo",
     "cf_project": "leamingtonspa---toplock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "rochdale.toplock-locksmiths.co.uk",
@@ -635,7 +682,8 @@
     "location": "Rochdale",
     "color": "Black White Gold Logo",
     "cf_project": "rochdale---toplock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "shoreham-by-sea.toplock-locksmiths.co.uk",
@@ -646,7 +694,8 @@
     "location": "Shoreham-by-Sea",
     "color": "Yellow Black Logo",
     "cf_project": "shoreham-by-sea---toplock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "stalbans.toplock-locksmiths.co.uk",
@@ -657,7 +706,8 @@
     "location": "St Albans",
     "color": "Metal White Orange Logo",
     "cf_project": "stalbans---toplock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "borehamwood.trulock-locksmiths.co.uk",
@@ -668,7 +718,8 @@
     "location": "Borehamwood",
     "color": "Red Yellow Logo",
     "cf_project": "borehamwood---trulock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "brighouse.trulock-locksmiths.co.uk",
@@ -679,7 +730,8 @@
     "location": "Brighouse",
     "color": "Blue Yellow White Logo",
     "cf_project": "brighouse---trulock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "ormskirk.trulock-locksmiths.co.uk",
@@ -690,7 +742,8 @@
     "location": "Ormskirk",
     "color": "Blue Green White Logo",
     "cf_project": "ormskirk---trulock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "rawtenstall.trulock-locksmiths.co.uk",
@@ -701,7 +754,8 @@
     "location": "Rawtenstall",
     "color": "Red White Blue Logo",
     "cf_project": "rawtenstall---trulock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "strattonstmargaret.trulock-locksmiths.co.uk",
@@ -712,7 +766,8 @@
     "location": "Stratton St Margaret",
     "color": "Yellow Black Logo",
     "cf_project": "strattonstmargaret---trulock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "washington.trulock-locksmiths.co.uk",
@@ -723,7 +778,8 @@
     "location": "Washington",
     "color": "Metal White Orange Logo",
     "cf_project": "washington---trulock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "woking.trulock-locksmiths.co.uk",
@@ -734,7 +790,8 @@
     "location": "Woking",
     "color": "Black White Gold Logo",
     "cf_project": "woking---trulock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "worthing.trulock-locksmiths.co.uk",
@@ -745,7 +802,8 @@
     "location": "Worthing",
     "color": "Black Gold Logo",
     "cf_project": "worthing---trulock-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "bridlington.boltfix-locksmiths.co.uk",
@@ -756,7 +814,8 @@
     "location": "Bridlington",
     "color": "Blue Yellow White Logo",
     "cf_project": "bridlington---boltfix-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "coseley.boltfix-locksmiths.co.uk",
@@ -767,7 +826,8 @@
     "location": "Coseley",
     "color": "Red White Blue Logo",
     "cf_project": "coseley---boltfix-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "darlaston.boltfix-locksmiths.co.uk",
@@ -778,7 +838,8 @@
     "location": "Darlaston",
     "color": "Yellow Black Logo",
     "cf_project": "darlaston---boltfix-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "doncaster.boltfix-locksmiths.co.uk",
@@ -789,7 +850,8 @@
     "location": "Doncaster",
     "color": "Black White Gold Logo",
     "cf_project": "doncaster---boltfix-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "grays.boltfix-locksmiths.co.uk",
@@ -800,7 +862,8 @@
     "location": "Grays",
     "color": "Red Yellow Logo",
     "cf_project": "grays---boltfix-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "jarrow.boltfix-locksmiths.co.uk",
@@ -811,7 +874,8 @@
     "location": "Jarrow",
     "color": "Blue Green White Logo",
     "cf_project": "jarrow---boltfix-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "oxford.boltfix-locksmiths.co.uk",
@@ -822,7 +886,8 @@
     "location": "Oxford",
     "color": "Black Gold Logo",
     "cf_project": "oxford---boltfix-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "scarborough.boltfix-locksmiths.co.uk",
@@ -833,7 +898,8 @@
     "location": "Scarborough",
     "color": "Metal White Orange Logo",
     "cf_project": "scarborough---boltfix-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "bexhill-on-sea.boltlok-locksmiths.co.uk",
@@ -844,7 +910,8 @@
     "location": "Bexhill-on-Sea",
     "color": "Red Yellow Logo",
     "cf_project": "bexhill-on-sea---boltlok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "bradleystoke.boltlok-locksmiths.co.uk",
@@ -855,7 +922,8 @@
     "location": "Bradley Stoke",
     "color": "Red White Blue Logo",
     "cf_project": "bradleystoke---boltlok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "gravesend.boltlok-locksmiths.co.uk",
@@ -866,7 +934,8 @@
     "location": "Gravesend",
     "color": "Metal White Orange Logo",
     "cf_project": "gravesend---boltlok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "grimsby.boltlok-locksmiths.co.uk",
@@ -877,7 +946,8 @@
     "location": "Grimsby",
     "color": "Black White Gold Logo",
     "cf_project": "grimsby---boltlok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "shipley.boltlok-locksmiths.co.uk",
@@ -888,7 +958,8 @@
     "location": "Shipley",
     "color": "Blue Green White Logo",
     "cf_project": "shipley---boltlok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "stowmarket.boltlok-locksmiths.co.uk",
@@ -899,7 +970,8 @@
     "location": "Stowmarket",
     "color": "Yellow Black Logo",
     "cf_project": "stowmarket---boltlok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "sunderland.boltlok-locksmiths.co.uk",
@@ -910,7 +982,8 @@
     "location": "Sunderland",
     "color": "Black Gold Logo",
     "cf_project": "sunderland---boltlok-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "aylesbury.boltman-locksmiths.co.uk",
@@ -921,7 +994,8 @@
     "location": "Aylesbury",
     "color": "Black White Gold Logo",
     "cf_project": "aylesbury---boltman-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "batley.boltman-locksmiths.co.uk",
@@ -932,7 +1006,8 @@
     "location": "Batley",
     "color": "Red Yellow Logo",
     "cf_project": "batley---boltman-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "huyton-with-roby.boltman-locksmiths.co.uk",
@@ -943,7 +1018,8 @@
     "location": "Huyton with Roby",
     "color": "Metal White Orange Logo",
     "cf_project": "huyton-with-roby---boltman-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "newport.boltman-locksmiths.co.uk",
@@ -954,7 +1030,8 @@
     "location": "Newport",
     "color": "Red White Blue Logo",
     "cf_project": "newport---boltman-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "pudsey.boltman-locksmiths.co.uk",
@@ -965,7 +1042,8 @@
     "location": "Pudsey",
     "color": "Blue Yellow White Logo",
     "cf_project": "pudsey---boltman-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "seaham.boltman-locksmiths.co.uk",
@@ -976,7 +1054,8 @@
     "location": "Seaham",
     "color": "Yellow Black Logo",
     "cf_project": "seaham---boltman-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "stanford-le-hope.boltman-locksmiths.co.uk",
@@ -987,7 +1066,8 @@
     "location": "Stanford-le-Hope",
     "color": "Blue Green White Logo",
     "cf_project": "stanford-le-hope---boltman-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "warrington.boltman-locksmiths.co.uk",
@@ -998,7 +1078,8 @@
     "location": "Warrington",
     "color": "Black Gold Logo",
     "cf_project": "warrington---boltman-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "bebington.boltpro-locksmiths.co.uk",
@@ -1009,7 +1090,8 @@
     "location": "Bebington",
     "color": "Metal White Orange Logo",
     "cf_project": "bebington---boltpro-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "bromsgrove.boltpro-locksmiths.co.uk",
@@ -1020,7 +1102,8 @@
     "location": "Bromsgrove",
     "color": "Blue Yellow White Logo",
     "cf_project": "bromsgrove---boltpro-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "hernebay.boltpro-locksmiths.co.uk",
@@ -1031,7 +1114,8 @@
     "location": "Herne Bay",
     "color": "Red White Blue Logo",
     "cf_project": "hernebay---boltpro-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "heswall.boltpro-locksmiths.co.uk",
@@ -1042,7 +1126,8 @@
     "location": "Heswall",
     "color": "Blue Green White Logo",
     "cf_project": "heswall---boltpro-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "slough.boltpro-locksmiths.co.uk",
@@ -1053,7 +1138,8 @@
     "location": "Slough",
     "color": "Black Gold Logo",
     "cf_project": "slough---boltpro-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "sunbury-on-thames.boltpro-locksmiths.co.uk",
@@ -1064,7 +1150,8 @@
     "location": "Sunbury-on-Thames",
     "color": "Yellow Black Logo",
     "cf_project": "sunbury-on-thames---boltpro-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "trowbridge.boltpro-locksmiths.co.uk",
@@ -1075,7 +1162,8 @@
     "location": "Trowbridge",
     "color": "Red Yellow Logo",
     "cf_project": "trowbridge---boltpro-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   },
   {
     "domain": "wallasey.boltpro-locksmiths.co.uk",
@@ -1086,6 +1174,7 @@
     "location": "Wallasey",
     "color": "Black White Gold Logo",
     "cf_project": "wallasey---boltpro-locksmiths",
-    "logo_present": true
+    "logo_present": true,
+    "hide_phone": true
   }
 ]

@@ -18,6 +18,7 @@
 //   CLOUDFLARE_API_TOKEN   (scoped token)   OR
 //   CLOUDFLARE_EMAIL + CLOUDFLARE_API_KEY   (global API key)
 
+import { stripPhone } from "./strip-phone.mjs";
 import { readFileSync, existsSync, mkdirSync, cpSync, readdirSync, statSync, writeFileSync, rmSync } from "node:fs";
 import { join, resolve, dirname, relative } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -86,6 +87,10 @@ for (const site of selected) {
 
     if (!args.dry_run) {
       runBuild(scratch);
+      if (site.hide_phone) {
+        const changed = stripPhone(join(scratch, "dist"), site.phone);
+        console.log(`  hide_phone: number removed from ${changed} file(s)`);
+      }
       if (!args.skip_deploy) {
         const accountId = await ensureProductionBranch(cfProject);
         runDeploy(scratch, cfProject, accountId);

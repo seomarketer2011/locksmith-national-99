@@ -155,7 +155,6 @@ function jsonLd(cfg, branches) {
       "@type": "Locksmith",
       name: `${cfg.brand} ${b.location}`,
       url: `https://${b.domain}/`,
-      telephone: b.phone,
       areaServed: [b.location, ...b.areas],
     })),
   }, null, 1);
@@ -395,12 +394,10 @@ function renderCoverage(cfg, branches) {
     ? `<div class="branch">
       <a class="town" href="https://${b.domain}/">${esc(b.location)}<span class="arrow">→</span></a>
       <span class="areas">${areaLine(cfg, b)}</span>
-      <a class="tel" href="tel:${telHref(b.phone)}">${esc(b.phone)}</a>
     </div>`
     : `<div class="branch-row">
       <a class="town" href="https://${b.domain}/">${esc(b.location)}<span class="arrow">→</span></a>
       <span class="areas">${areaLine(cfg, b)}</span>
-      <a class="tel" href="tel:${telHref(b.phone)}">${esc(b.phone)}</a>
     </div>`).join("\n    ");
   return `<section class="pad coverage${dark}" id="branches"><div class="wrap">
   <div class="sec-head">
