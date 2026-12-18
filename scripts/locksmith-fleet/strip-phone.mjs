@@ -36,6 +36,10 @@ export function stripText(src, phone, log) {
   s = s.replace(/,\s*"telephone"\s*:\s*"[^"]*"/g, "").replace(/"telephone"\s*:\s*"[^"]*"\s*,?/g, "");
   // 3. plain-text number
   s = s.replace(num, M);
+  // labels and contact-page copy that only made sense with the number
+  s = s.replace(new RegExp(`<p\\b[^>]*>\\s*24/7 Emergency Line\\s*<\\/p>(\\s*)${M}`, "g"), `$1${M}`);
+  s = s.replace(/For urgent assistance, call our emergency line directly\. For general enquiries or to book non-emergency work, call the same number: we answer 24 hours a day, 7 days a week\./g,
+    "Our locksmiths work 24 hours a day, 7 days a week.");
   // 4. collapse containers that held only removed things
   const collapse = new RegExp(`<(${COLLAPSE_TAGS})\\b[^>]*>(?:\\s|${M})*${M}(?:\\s|${M})*<\\/\\1>`, "gi");
   for (let prev = ""; prev !== s; ) { prev = s; s = s.replace(collapse, M); }
