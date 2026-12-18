@@ -110,6 +110,14 @@ function loadBranches(cfg) {
 
 // ---------------------------------------------------------------- render
 
+function telHref(phone) {
+  // UK national format like "0121 400 0413" -> E.164 "+441214000413"
+  const digits = (phone || "").replace(/\D/g, "");
+  if (digits.startsWith("0")) return `+44${digits.slice(1)}`;
+  if (digits.startsWith("44")) return `+${digits}`;
+  return `+44${digits}`;
+}
+
 function esc(s) {
   return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
@@ -253,18 +261,21 @@ ${jsonLd(cfg, branches)}
   .coverage.dark .sec-head h2{color:#fff}
   .coverage.dark .sec-head p{color:rgba(255,255,255,.7)}
   .branch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
-  .branch{display:block;border-radius:var(--radius);padding:1.25rem 1.4rem;transition:.2s;border:1px solid var(--line);background:#fff}
+  .branch{position:relative;display:block;border-radius:var(--radius);padding:1.25rem 1.4rem;transition:.2s;border:1px solid var(--line);background:#fff}
   .coverage.dark .branch{background:var(--ink2);border-color:rgba(255,255,255,.14)}
   .branch:hover{border-color:var(--primary);transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.12)}
   .branch .town{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:1.08rem;margin-bottom:.35rem}
   .branch .town .arrow{color:var(--accent);transition:.2s}
   .branch:hover .town .arrow{transform:translateX(3px)}
   .branch .areas{font-size:.86rem;line-height:1.5;opacity:.75;margin-bottom:.55rem}
+  .branch .town::after,.branch-row .town::after{content:"";position:absolute;inset:0}
+  .branch .tel,.branch-row .tel{position:relative;z-index:1}
+  .branch .tel:hover,.branch-row .tel:hover{text-decoration:underline}
   .branch .tel{font-size:.9rem;font-weight:600;color:var(--primary)}
   .coverage.dark .branch .tel{color:var(--accent)}
   .branch-list{columns:1;column-gap:2.5rem;max-width:900px;margin:0 auto}
   @media(min-width:700px){.branch-list{columns:2}}
-  .branch-row{break-inside:avoid;display:block;padding:1.05rem 0;border-bottom:1px solid var(--line)}
+  .branch-row{position:relative;break-inside:avoid;display:block;padding:1.05rem 0;border-bottom:1px solid var(--line)}
   .coverage.dark .branch-row{border-color:rgba(255,255,255,.14)}
   .branch-row .town{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:1.05rem}
   .branch-row .town .arrow{color:var(--primary)}
@@ -381,16 +392,16 @@ function renderCoverage(cfg, branches) {
   const dark = cfg.theme.coverageDark ? " dark" : "";
   const cards = (cfg.theme.coverageStyle || "cards") === "cards";
   const items = branches.map(b => cards
-    ? `<a class="branch" href="https://${b.domain}/">
-      <span class="town">${esc(b.location)}<span class="arrow">→</span></span>
+    ? `<div class="branch">
+      <a class="town" href="https://${b.domain}/">${esc(b.location)}<span class="arrow">→</span></a>
       <span class="areas">${areaLine(cfg, b)}</span>
-      <span class="tel">${esc(b.phone)}</span>
-    </a>`
-    : `<a class="branch-row" href="https://${b.domain}/">
-      <span class="town">${esc(b.location)}<span class="arrow">→</span></span>
+      <a class="tel" href="tel:${telHref(b.phone)}">${esc(b.phone)}</a>
+    </div>`
+    : `<div class="branch-row">
+      <a class="town" href="https://${b.domain}/">${esc(b.location)}<span class="arrow">→</span></a>
       <span class="areas">${areaLine(cfg, b)}</span>
-      <span class="tel">${esc(b.phone)}</span>
-    </a>`).join("\n    ");
+      <a class="tel" href="tel:${telHref(b.phone)}">${esc(b.phone)}</a>
+    </div>`).join("\n    ");
   return `<section class="pad coverage${dark}" id="branches"><div class="wrap">
   <div class="sec-head">
     <h2>${esc(cov.heading)}</h2>
